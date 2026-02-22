@@ -1,0 +1,20 @@
+{
+  "agent_name": "Team Announcements Agent",
+  "agent_id": "699aea1a5ee774e00d997ed3",
+  "description": "Posts operational announcements, specials, and updates to the restaurant team's Slack channel",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "channel": "string",
+    "message_preview": "string",
+    "posted_at": "string"
+  },
+  "example_response": {
+    "status": "Status of the announcement: posted, failed, pending",
+    "channel": "The Slack channel the announcement was posted to",
+    "message_preview": "Preview of the message that was posted",
+    "posted_at": "Timestamp when the announcement was posted"
+  }
+}

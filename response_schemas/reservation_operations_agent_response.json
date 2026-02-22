@@ -1,0 +1,18 @@
+{
+  "agent_name": "Reservation & Operations Agent",
+  "agent_id": "699aea1948ce0d7aab699942",
+  "description": "Manages table reservations - creates, finds, modifies, and cancels calendar events representing bookings; checks availability",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action": "string",
+    "message": "string",
+    "reservation_details": "string"
+  },
+  "example_response": {
+    "action": "The action performed: created, found, cancelled, listed, checked_availability",
+    "message": "Human readable summary of what was done",
+    "reservation_details": "Details of the reservation if applicable"
+  }
+}

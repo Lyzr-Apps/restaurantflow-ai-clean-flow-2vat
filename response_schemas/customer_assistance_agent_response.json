@@ -1,0 +1,18 @@
+{
+  "agent_name": "Customer Assistance Agent",
+  "agent_id": "699ae9d56d8e07bd9c6d119e",
+  "description": "Answers customer queries about menu items, dietary info, restaurant hours, policies, and FAQs by searching the restaurant knowledge base",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "source": "string",
+    "confidence": "string"
+  },
+  "example_response": {
+    "answer": "The answer to the customer question",
+    "source": "Where the information was found",
+    "confidence": "How confident the agent is: high, medium, or low"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+    {"id": "customer_assistance_agent", "type": "Agent", "label": "Customer Assistance Agent", "nodeCategory": "agent"},
+    {"id": "reservation_operations_agent", "type": "Agent", "label": "Reservation & Operations Agent", "nodeCategory": "agent"},
+    {"id": "daily_report_agent", "type": "Agent", "label": "Daily Report Agent", "nodeCategory": "agent"},
+    {"id": "team_announcements_agent", "type": "Agent", "label": "Team Announcements Agent", "nodeCategory": "agent"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "customer_assistance_agent"},
+    {"source": "input_node", "target": "reservation_operations_agent"},
+    {"source": "input_node", "target": "daily_report_agent"},
+    {"source": "input_node", "target": "team_announcements_agent"}
+  ]
+}

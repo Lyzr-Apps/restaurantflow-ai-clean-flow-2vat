@@ -1,0 +1,15 @@
+{
+  "agent_name": "Team Announcements Agent",
+  "agent_id": "699aea1a5ee774e00d997ed3",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "status": {"type": "string", "description": "Status of the announcement: posted, failed, pending"},
+    "channel": {"type": "string", "description": "The Slack channel the announcement was posted to"},
+    "message_preview": {"type": "string", "description": "Preview of the message that was posted"},
+    "posted_at": {"type": "string", "description": "Timestamp when the announcement was posted"}
+  },
+  "tools": ["SLACK_CHAT_POST_MESSAGE", "SLACK_LIST_ALL_CHANNELS"],
+  "has_knowledge_base": false
+}

@@ -1,0 +1,15 @@
+{
+  "agent_name": "Daily Report Agent",
+  "agent_id": "699aea1978d0ec90a58b9760",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "status": {"type": "string", "description": "Status of the report: sent, failed, pending"},
+    "recipient": {"type": "string", "description": "Email address the report was sent to"},
+    "summary": {"type": "string", "description": "Brief summary of what the report contained"},
+    "sent_at": {"type": "string", "description": "Timestamp when the report was sent"}
+  },
+  "tools": ["GMAIL_SEND_EMAIL"],
+  "has_knowledge_base": false
+}

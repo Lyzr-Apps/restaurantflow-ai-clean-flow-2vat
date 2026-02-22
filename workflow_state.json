@@ -1,0 +1,51 @@
+{
+  "app_name": "RestaurantFlow AI",
+  "agents": {
+    "customer_assistance_agent": {
+      "agent_id": "699ae9d56d8e07bd9c6d119e",
+      "name": "Customer Assistance Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_knowledge_base": true,
+      "rag_id": "699ae9c7e12ce16820315e03",
+      "rag_name": "restaurantflowkbmady",
+      "tools": [],
+      "type": "json"
+    },
+    "reservation_operations_agent": {
+      "agent_id": "699aea1948ce0d7aab699942",
+      "name": "Reservation & Operations Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_knowledge_base": false,
+      "tools": ["GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_EVENT", "GOOGLECALENDAR_DELETE_EVENT", "GOOGLECALENDAR_FIND_FREE_SLOTS", "GOOGLECALENDAR_LIST_EVENTS"],
+      "type": "json"
+    },
+    "daily_report_agent": {
+      "agent_id": "699aea1978d0ec90a58b9760",
+      "name": "Daily Report Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_knowledge_base": false,
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "type": "json"
+    },
+    "team_announcements_agent": {
+      "agent_id": "699aea1a5ee774e00d997ed3",
+      "name": "Team Announcements Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_knowledge_base": false,
+      "tools": ["SLACK_CHAT_POST_MESSAGE", "SLACK_LIST_ALL_CHANNELS"],
+      "type": "json"
+    }
+  },
+  "agent_ids": [
+    "699ae9d56d8e07bd9c6d119e",
+    "699aea1948ce0d7aab699942",
+    "699aea1978d0ec90a58b9760",
+    "699aea1a5ee774e00d997ed3"
+  ],
+  "rag_id": "699ae9c7e12ce16820315e03",
+  "rag_name": "restaurantflowkbmady"
+}

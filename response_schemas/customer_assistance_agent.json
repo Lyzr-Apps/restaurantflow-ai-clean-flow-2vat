@@ -1,0 +1,15 @@
+{
+  "agent_name": "Customer Assistance Agent",
+  "agent_id": "699ae9d56d8e07bd9c6d119e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "answer": {"type": "string", "description": "The answer to the customer question"},
+    "source": {"type": "string", "description": "Where the information was found"},
+    "confidence": {"type": "string", "description": "How confident the agent is: high, medium, or low"}
+  },
+  "tools": [],
+  "has_knowledge_base": true,
+  "rag_id": "699ae9c7e12ce16820315e03"
+}

@@ -1,0 +1,20 @@
+{
+  "agent_name": "Daily Report Agent",
+  "agent_id": "699aea1978d0ec90a58b9760",
+  "description": "Generates a daily operational summary covering covers, trends, and highlights, and sends it to the manager's email address via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "recipient": "string",
+    "summary": "string",
+    "sent_at": "string"
+  },
+  "example_response": {
+    "status": "Status of the report: sent, failed, pending",
+    "recipient": "Email address the report was sent to",
+    "summary": "Brief summary of what the report contained",
+    "sent_at": "Timestamp when the report was sent"
+  }
+}

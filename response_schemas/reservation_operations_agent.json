@@ -1,0 +1,14 @@
+{
+  "agent_name": "Reservation & Operations Agent",
+  "agent_id": "699aea1948ce0d7aab699942",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "action": {"type": "string", "description": "The action performed: created, found, cancelled, listed, checked_availability"},
+    "message": {"type": "string", "description": "Human readable summary of what was done"},
+    "reservation_details": {"type": "string", "description": "Details of the reservation if applicable"}
+  },
+  "tools": ["GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_EVENT", "GOOGLECALENDAR_DELETE_EVENT", "GOOGLECALENDAR_FIND_FREE_SLOTS", "GOOGLECALENDAR_LIST_EVENTS"],
+  "has_knowledge_base": false
+}
